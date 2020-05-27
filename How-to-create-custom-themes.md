@@ -30,6 +30,10 @@ If you want to show the footertext, type this: `<?php echo $footertext; ?>`
 If you want to make a section for the most recent blogposts, type this: `<?php include "content/blog.php"; ?>`.<br>
 For now these three things are the only thing available, but when it is available (somewhere next month) you'll be able to use `<?php include "content/menu.php"; ?>` in your header for the menu. More content will be added over time, and when it is available it will be on this page.<br>
 #### Creating a custom pages
-It works exactly the same for custom pages. For custom pages are all the things above and a few more things available. On pages you can also show the pagetitle, and the pagecontent. The snippets are shown below.<br>
+It works exactly the same for custom pages. But on pages you can also show the pagetitle, and the pagecontent. The snippets are shown below.<br>
 For the pagetitle: `<?php echo $pagetitle; ?>`<br>
 For the page content: `<?php echo $content; ?>`
+#### Creating custom blogpostpages
+The same story for custom blogpostpages. For this type of page you can use 8 different snippets (also counting the not yet working menu). The new snippets are shown below (again).<br>
+For the author: `<?php echo $auteur; ?>` (sorry, language is dutch at this one)
+For the tags: `<?php echo $tags; ?>` 
