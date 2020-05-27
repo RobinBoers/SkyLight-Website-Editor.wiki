@@ -2,4 +2,34 @@ Do you want to create custom themes for SkyLight website builder?<br>
 See the documentation below:<br><br>
 
 ### Downloading the basetheme
-Start by downloading the basetheme from 
+Start by downloading the basetheme from [github.com/RobinBoers/SkyLight-basetheme](https://github.com/RobinBoers/SkyLight-basetheme)<br><br>
+
+### Editing the files
+You can edit the files to your liking. Just make sure you don't remove this part:<br>
+
+```
+<?php 
+    include "content/siteinformation.php";
+
+    include("content/views.php");
+    $views = $views + 1; //echo $views;
+    $fp = fopen("content/views.php", 'w+');
+    fwrite($fp, "
+    <?php
+    \$views = ".$views.";
+    ?>
+    ");
+    fclose($fp);
+
+    $pagename = basename(__FILE__, ".php");
+?>
+```
+#### Creating a custom homepage
+So you downloaded the files, and you don't know what to do with them. Well you have to see it like this: it are just html documents, but on the places you want to have the title, you don't typ the title, but this: `<?php echo $sitetitle; ?>` as long as you have the snippet above in your `<head>` you'll be fine, and the editor will fill it in for you.<br>
+If you want to show the footertext, type this: `<?php echo $footertext; ?>`
+If you want to make a section for the most recent blogposts, type this: `<?php include "content/blog.php"; ?>`.<br>
+For now these three things are the only thing available, but when it is available (somewhere next month) you'll be able to use `<?php include "content/menu.php"; ?>` in your header for the menu. More content will be added over time, and when it is available it will be on this page.<br>
+#### Creating a custom pages
+It works exactly the same for custom pages. For custom pages are all the things above and a few more things available. On pages you can also show the pagetitle, and the pagecontent. The snippets are shown below.<br>
+For the pagetitle: `<?php echo $pagetitle; ?>`<br>
+For the page content: `<?php echo $content; ?>`
