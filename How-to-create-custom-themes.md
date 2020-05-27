@@ -36,4 +36,10 @@ For the page content: `<?php echo $content; ?>`
 #### Creating custom blogpostpages
 The same story for custom blogpostpages. For this type of page you can use 8 different snippets (also counting the not yet working menu). The new snippets are shown below (again).<br>
 For the author: `<?php echo $auteur; ?>` (sorry, language is dutch at this one)
-For the tags: `<?php echo $tags; ?>` 
+For the tags: `<?php echo $tags; ?>` <br>
+#### Creating a custom stylesheet
+If you want to use a custom stylesheet, you'll need to use the file theme.css
+#### Other files
+Other files will automaticly be uploaded to content/uploads
+### Zipping and uploading your theme
+When you've editted the files, and you like your new theme it is time to zip your files, and upload them into SkyLight website builder. So when you've zipped your files, go to SkyLight website builder, and click on the tab themes. The click "select files" and choose your zipped folder. Then click upload, and enjoy your new theme!
