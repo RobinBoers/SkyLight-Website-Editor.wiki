@@ -27,16 +27,17 @@ You can edit the files to your liking. Just make sure you don't remove this part
 #### Creating a custom homepage
 So you downloaded the files, and you don't know what to do with them. Well you have to see it like this: it are just html documents, but on the places you want to have the title, you don't typ the title, but this: `<?php echo $sitetitle; ?>` as long as you have the snippet above in your `<head>` you'll be fine, and the editor will fill it in for you.<br>
 If you want to show the footertext, type this: `<?php echo $footertext; ?>`
-If you want to make a section for the most recent blogposts, type this: `<?php include "content/blog.php"; ?>`.<br>
-For now these three things are the only thing available, but when it is available (somewhere next month) you'll be able to use `<?php include "content/menu.php"; ?>` in your header for the menu. More content will be added over time, and when it is available it will be on this page.<br>
+If you want to make a section for the most recent blogposts, type this: `<?php include "content/blog.php"; ?>`.<br> If you want to insert a menu (in the header) you can use: `<?php include "content/menu.php"; ?>`
+For now these four snippets are the only thing available. More content will be added over time, and when it is available it will be listed on this page.<br>
 #### Creating a custom pages
 It works exactly the same for custom pages. But on pages you can also show the pagetitle, and the pagecontent. The snippets are shown below.<br>
 For the pagetitle: `<?php echo $pagetitle; ?>`<br>
 For the page content: `<?php echo $content; ?>`
 #### Creating custom blogpostpages
 The same story for custom blogpostpages. For this type of page you can use 8 different snippets (also counting the not yet working menu). The new snippets are shown below (again).<br>
-For the author: `<?php echo $auteur; ?>` (sorry, language is dutch at this one)
+For the author: `<?php echo $auteur; ?>` (sorry, language is dutch at this one)<br>
 For the tags: `<?php echo $tags; ?>` <br>
+For the date (published): `<?php echo $date; ?>` <br>
 #### Creating a custom stylesheet
 If you want to use a custom stylesheet, you'll need to use the file theme.css
 #### Other files
