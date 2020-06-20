@@ -3,4 +3,4 @@ Welcome to the SkyLight Website Builder wiki!<br>
 On this wiki you'll find the documentation of SkyLight website builder.
 There are now 2 tutorials:
 - [How to create custom themes](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-create-custom-themes)
-- [How to find your dashboard [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/I-can't-find-my-dashboard!)
+- [How to find your dashboard [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-find-your-dashboard-%5BHelp%5D)
