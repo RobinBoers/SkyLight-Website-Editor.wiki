@@ -4,3 +4,6 @@ Go to your website, where you installed SkyLight Website Builder. If you install
 Your now successfully on your dashboard! (Don't forget to change the default password in the security section on the settings panel)
 
 If you need any help with other problems, look at this wiki, or send me an email at robin@geheimesite.nl
+
+
+*If you are using a old version of SkyLight (v0.02.1 and below), the uri is /edit and not /login.
