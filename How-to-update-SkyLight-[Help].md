@@ -6,5 +6,8 @@ Since SkyLight v0.03-beta there's a online updater. This checks at my server for
 - Click "Download the update"
 - Click "Install the update"
 - You're done!
+
+This updates all the core files. This includes the blogging module, login functions, settings, and the entire backend.<br>This does NOT update optional files like stylesheets and images.<br>
+These can be updated at the data section in the settings panel.
 <br><br>
 ALWAYS MAKE SURE TO BACKUP YOUR USERDATA. UPDATING TENDS TO BREAK STUFF
