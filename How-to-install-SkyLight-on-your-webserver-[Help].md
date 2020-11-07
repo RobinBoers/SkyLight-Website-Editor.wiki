@@ -20,4 +20,4 @@ To do this, open FileZilla and type in your username, password and IP address (w
 Then find the public_html folder. This folder is located at /domains/yourdomain.com/public_html/<br>
 Then unzip the package and upload it to the server.<br>
 That's it.<br><br>
-Take a look at this tutorial to setup your website: [Coming soon]()
+Take a look at this tutorial to setup your website: [How to setup SkyLight [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-setup-SkyLight-%5BHelp%5D)
