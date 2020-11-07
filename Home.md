@@ -12,6 +12,7 @@ These are the tutorials so far:<br>
 
 **Theming & Customization**
 <br>
+- [How to use themes](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-use-themes)
 - [How to create custom themes](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-create-custom-themes)
 - [How to add ore remove a logo [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/Add-or-remove-a-logo-%5BHelp%5D)
 
