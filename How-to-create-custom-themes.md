@@ -2,6 +2,7 @@ Do you want to create custom themes for SkyLight website builder?<br>
 See the documentation below:<br><br>
 
 ### Downloading the basetheme
+You will need some knowledge of html and php.<br>
 Start by downloading the basetheme from [github.com/RobinBoers/SkyLight-basetheme](https://github.com/RobinBoers/SkyLight-basetheme)<br><br>
 
 ### Editing the files
