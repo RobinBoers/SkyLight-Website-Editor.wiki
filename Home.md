@@ -16,6 +16,6 @@ These are the tutorials so far:<br>
 - [How to create custom themes](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-create-custom-themes)
 - [How to add or remove a logo [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/Add-or-remove-a-logo-%5BHelp%5D)
 
-**Theming & Customization**
+**Advanced**
 <br>
 - [How to backup your userdata [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-backup-your-userdata-%5BHelp%5D)
