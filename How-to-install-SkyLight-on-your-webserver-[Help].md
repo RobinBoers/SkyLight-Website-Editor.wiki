@@ -9,7 +9,7 @@ You will need 3 things:<br>
 - The latest SkyLight package
 - A FTP program
 
-<br>If your searching for a good place to get a domain and webserver, check out [bHosted](https://www.bhosted.nl).<br>
+<br>If your searching for a good place to get a domain and webserver, check out [bHosted](https://www.bhosted.nl?ref=97f4c4a4b13e269e12cfd4f0352ba527).<br>
 They offer great webhosting for a affordable price.<br><br>
 
 A great free FTP program is FileZilla: [filezilla-project.org](https://filezilla-project.org/)
