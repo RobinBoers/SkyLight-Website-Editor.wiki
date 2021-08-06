@@ -18,8 +18,8 @@ Replace the old changelog at with a new one and upload to `https://code.geheimes
 
 ## Create a github release
 
-Create a github release and upload the packaged files (package.zip) as one of the assets.
+Create a github release and upload the packaged files (`/edit/*`) named package.zip as one of the assets for that release. SkyLight will pull these and overwrite the old core files.
 
 ## Update the online version string
 
-SkyLight uses a textfile hosted at `https://code.geheimesite.nl/package/SkyLight/latest.txt` to check if it is at the latest version. Update this file to the new version string, and all the SkyLight instances will tell the users to update (all the users is me in this case :))
+SkyLight uses a textfile hosted at `https://code.geheimesite.nl/package/SkyLight/latest.txt` to check if it is at the latest version. Update this file to the new version string, and all the SkyLight instances will tell the users to update (all user = only me :D )
