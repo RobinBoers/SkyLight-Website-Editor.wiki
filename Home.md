@@ -5,10 +5,10 @@ These are the tutorials so far:<br>
 <br>
 **Setup & Installation**
 <br>
-- [How to find your dashboard [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-find-your-dashboard-%5BHelp%5D)
-- [How to install SkyLight on your webserver [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-install-SkyLight-on-your-webserver-%5BHelp%5D)
-- [How to setup SkyLight [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-setup-SkyLight-%5BHelp%5D)
-- [How to update SkyLight [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-update-SkyLight-%5BHelp%5D)
+- [How to find your dashboard [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-find-your-dashboard)
+- [How to install SkyLight on your webserver [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-install-SkyLight-on-your-webserver)
+- [How to setup SkyLight [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-setup-SkyLight)
+- [How to update SkyLight [Help]](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-update-SkyLight)
 
 **Theming & Customization**
 <br>
