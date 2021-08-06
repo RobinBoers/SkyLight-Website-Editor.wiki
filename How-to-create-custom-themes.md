@@ -46,6 +46,6 @@ To display other posts (excludes the current post by default): `<?php include ".
 #### Creating a custom stylesheet
 Your CSS can be placed in theme.css
 #### Other files
-Other files will automaticly be uploaded to content/uploads
+Other files will automaticly be uploaded to content/uploads<br><br>
 ### Zipping and uploading your theme
 When you've edited the files, and you like your new theme it is time to zip your files, and upload them into SkyLight website builder. So when you've zipped your files, go to SkyLight website builder, and click on the tab themes. The click "select files" and choose your zipped folder. Then click upload, and enjoy your new theme!
