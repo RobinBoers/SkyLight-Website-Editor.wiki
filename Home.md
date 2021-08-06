@@ -1,7 +1,6 @@
 #### Welcome
 Welcome to the SkyLight Website Builder wiki!<br>
 On this wiki you'll find the documentation for SkyLight website builder.<br>
-These are the tutorials so far:<br>
 <br>
 **Setup & Installation**
 <br>
