@@ -36,13 +36,13 @@ git clone https://github.com/RobinBoers/SkyLight-Website-Editor
 
 After installation there are a few important things to do:
 
-#### 1: Change the password
+### 1: Change the password
 
 This step is quite simple. The option to change the password is located at the settings panel in the "Security" section. 
 
 You can login at **yourdomain.com/login** or **yourdomain.com/subdirectory/login** if you installed SkyLight in a subdirectory. The default password is `root`. It can be used with any username, because I haven't added, and do not plan on adding, accounts. The username you enter will appear under the posts and comments you make, but has no other effect.
 
-#### 2: Change installation directory
+### 2: Change installation directory
 
 This step is only required if you installed SkyLight in a subdirectory. 
 
@@ -50,15 +50,15 @@ Go to the settings panel and scroll down to the "Advanced" section. Here, you wi
 
 If you installed SkyLight in **yourdomain.com/blog**, you need to change this value to `/blog`. If you installed it at **yourdomain.com/news/blog**, you need to change it to `/news/blog`. Make sure to do this correctly, because otherwise the site will not function correctly.
 
-#### 3: Enter site information
+### 3: Enter site information
 
 You can change the title, description, footertext, copyright text and other stuff at the settings panel in the "General" section.
 
-#### 4: Download a theme
+### 4: Download a theme
 
 The default theme is named Ugly Blue, and that is because it is quite UGLY (and also blue). If you want to change this, you can download new themes from the Theme Gallery in the themes panel.
 
-#### 5: Create some content
+### 5: Create some content
 
 Now it is time to add some content to your beautiful website. There are some example posts and comments on your new site that teach you exactly how to do this, but here's  a short summary:
 
