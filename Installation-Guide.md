@@ -38,7 +38,9 @@ After installation there are a few important things to do:
 
 #### 1: Change the password
 
-This step is quite simple. The option to change the password is located at the settings panel in the "Security" section. You can login at _yourdomain.com/login_ or _yourdomain.com/subdirectory/login_ if you installed SkyLight in a subdirectory
+This step is quite simple. The option to change the password is located at the settings panel in the "Security" section. 
+
+You can login at **yourdomain.com/login** or **yourdomain.com/subdirectory/login** if you installed SkyLight in a subdirectory. The default password is `root`. It can be used with any username, because I haven't added, and do not plan on adding, accounts. The username you enter will appear under the posts and comments you make, but has no other effect.
 
 #### 2: Change installation directory
 
