@@ -47,7 +47,7 @@ For the page content: `<?php echo $content; ?>`
 The same story for custom blogpost pages. For this type of page you can use 8 different snippets. The new snippets are shown below (again).<br>
 For the author: `<?php echo $auteur; ?>` (sorry, language is dutch at this one)<br>
 For the tags: `<?php echo $tags; ?>` <br>
-For the date (published): `<?php echo $date; ?>` <br>
+For the date (published): `<?php echo $datum; ?>` (also dutch...) <br>
 For the comments: `<?php include "../content/comments.php" ?>` <br>
 
 To display other posts (excludes the current post by default): `<?php include "../content/blog.php" ?>` <br>
