@@ -6,12 +6,10 @@ You will need 3 things:
 - A domain
 - A webserver capable of running PHP
 - The latest SkyLight package
-- A FTP program like FileZilla
+- A FTP program like [FileZilla](https://filezilla-project.org/)
 
 If your searching for a good place to get a domain and webserver, check out [bHosted](https://www.bhosted.nl?ref=97f4c4a4b13e269e12cfd4f0352ba527).  
 They offer great webhosting for a affordable price.
-
-A great free FTP program is FileZilla: [filezilla-project.org](https://filezilla-project.org/)
 
 **NOTE: SkyLight is written for PHP 7. It will not work in PHP 8. I found that out the hard way because I accedentaly updated XAMPP. Make sure the PHP version of your server is PHP 7**
 
