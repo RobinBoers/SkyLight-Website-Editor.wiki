@@ -17,7 +17,8 @@ They offer great webhosting for a affordable price.
 
 ### Stable
 
-Download SkyLight from GitHub. You can find the latest stable release here: <>
+Download SkyLight from GitHub. You can find the latest stable release here:  
+<https://github.com/RobinBoers/SkyLight-Website-Editor/releases>
 
 **NOTE: Download `Source code (zip)` and not `package.zip`, because `package.zip` is for online updating only and doesn't work on its own!**
 
