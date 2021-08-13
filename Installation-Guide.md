@@ -2,7 +2,7 @@ This guide shows you how to install Skylight.
 
 ## What do you need?
 
-You will need 3 things:<br>
+You will need 3 things:  
 - A domain
 - A webserver
 - The latest SkyLight package
@@ -15,11 +15,22 @@ A great free FTP program is FileZilla: [filezilla-project.org](https://filezilla
 
 ## Installation
 
-1. Login to your server using FTP
-2. Find the root folder  
-This is different per hosting provider, mine is `public_html`, located at `/domains/yourdomain.com/public_html/`)
-3. Unzip the zip file you downloaded and upload it to the root folder.  
-You can also upload to subdirectories, if you want to have SkyLight installed at `yourdomain.com/blog` for example.
+### Stable
+
+Download SkyLight from GitHub. You can find the latest stable release here: <>
+
+**NOTE: Download `Source code (zip)` and not `package.zip`, because `package.zip` is for online updating only and doesn't work on its own!**
+
+Unzip the zip file you downloaded and upload it to the root folder. The location of this folder is different per hosting provider. Mine is `public_html`, located at _/domains/yourdomain.com/public_html/_   
+You can also upload to subdirectories, if you want to have SkyLight installed at _yourdomain.com/blog_ for example.
+
+### Developer preview
+
+If you want to run a developer preview built, git clone from master:
+
+```
+git clone https://github.com/RobinBoers/SkyLight-Website-Editor
+```  
 
 ## Setup
 
@@ -27,7 +38,7 @@ After installation there are a few important things to do:
 
 #### 1: Change the password
 
-This step is quite simple. The option to change the password is located at the settings panel in the "Security" section.
+This step is quite simple. The option to change the password is located at the settings panel in the "Security" section. You can login at _yourdomain.com/login_ or _yourdomain.com/subdirectory/login_ if you installed SkyLight in a subdirectory
 
 #### 2: Change installation directory
 
@@ -35,7 +46,7 @@ This step is only required if you installed SkyLight in a subdirectory.
 
 Go to the settings panel and scroll down to the "Advanced" section. Here, you will find the option "Installation directory". 
 
-If you installed SkyLight in `yourdomain.com/blog`, you need to change this value to `/blog`. If you installed it at `yourdomain.com/news/blog`, you need to change it to `/news/blog`. Make sure to do this correctly, because otherwise the site will not function correctly.
+If you installed SkyLight in **yourdomain.com/blog**, you need to change this value to `/blog`. If you installed it at **yourdomain.com/news/blog**, you need to change it to `/news/blog`. Make sure to do this correctly, because otherwise the site will not function correctly.
 
 #### 3: Enter site information
 
