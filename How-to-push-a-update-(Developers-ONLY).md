@@ -1,1 +1,0 @@
-Moved to [How to push a**n** update (Developers ONLY)](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-push-an-update-(Developers-ONLY))
