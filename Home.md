@@ -4,7 +4,6 @@ On this wiki you'll find the documentation for SkyLight website builder.<br>
 <br>
 **Setup & Installation**
 <br>
-- [How to access your dashboard](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-find-your-dashboard)
 - [Installation Guide](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/Installation-Guide)
 - [How to update SkyLight](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-update-SkyLight)
 
