@@ -1,1 +1,0 @@
-Moved to: <https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/Installation-Guide>
