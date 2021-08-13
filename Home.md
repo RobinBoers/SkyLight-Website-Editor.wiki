@@ -16,3 +16,8 @@ On this wiki you'll find the documentation for SkyLight website builder.<br>
 **Advanced**
 <br>
 - [How to backup your userdata](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-backup-your-userdata)
+
+**Development**
+<br>
+- [How to push an update](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-push-an-update-(Developers-ONLY))
+- [Why wont the online updates work with custom version strings?](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/Why-wont-the-online-updates-work-with-custom-version-strings%3F)
