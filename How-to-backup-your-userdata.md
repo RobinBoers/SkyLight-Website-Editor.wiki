@@ -1,2 +1,9 @@
-To backup your userdata in the latest version of SkyLight (version v0.03-beta and above), go to the settings panel, and scroll down to the very bottom. You'll see a section called "Data". Click the button "Download". It will promt you to download a zipfile. This zipfile contains all of your userdata. This includes blogposts, pages, site-information, password (hashed), analytics, logo, and all other content from your website.
+In SkyLight v0.03-beta and above follow these steps to download a ZiP file containing all your userdata.
+
+1. Go to the settings panel
+2. Scroll down to the very bottom
+3. You'll see a section called "Data". Click the "Download" button.
+
+This zipfile contains all of your userdata. This includes blogposts, pages, site-information, password (hashed), analytics, logo, and all other content from your website.
+
 This backup can later be restored with the "Restore" button. Always make sure to create backup before updating, because updating tends to break things.
