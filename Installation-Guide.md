@@ -2,7 +2,7 @@ This guide shows you how to install Skylight.
 
 ## What do you need?
 
-You will need 3 things:  
+You will need four things:  
 - A domain
 - A webserver capable of running PHP
 - The latest SkyLight package
@@ -11,7 +11,7 @@ You will need 3 things:
 If your searching for a good place to get a domain and webserver, check out [bHosted](https://www.bhosted.nl?ref=97f4c4a4b13e269e12cfd4f0352ba527).  
 They offer great webhosting for a affordable price.
 
-**NOTE: SkyLight is written for PHP 7. It will not work in PHP 8. I found that out the hard way because I accedentaly updated XAMPP. Make sure the PHP version of your server is PHP 7**
+**NOTE: SkyLight is written for PHP 7. It will not work in PHP 8. I found that out the hard way because I accidentaly updated XAMPP. Make sure the PHP version of your server is set to PHP 7**
 
 ## Installation
 
@@ -47,6 +47,8 @@ You can login at **yourdomain.com/login** or **yourdomain.com/subdirectory/login
 
 **NOTE: This step is only required if you installed SkyLight in a subdirectory.**
 
+**ALSO NOTE: When using a developer preview (aka cloning from master) the installation directory will already be set (for my local environment) and needs to be changed before doing anything else!**
+
 Go to the settings panel and scroll down to the "Advanced" section. Here, you will find the option "Installation directory".  
 If you installed SkyLight in **yourdomain.com/blog**, you need to change this value to `/blog`. If you installed it at **yourdomain.com/news/blog**, you need to change it to `/news/blog`. Make sure to do this correctly, because otherwise the site will not function correctly.
 
@@ -63,7 +65,7 @@ and other stuff at the settings panel in the "General" section.
 
 ### 4: Download a theme
 
-The default theme is named Ugly Blue, and that is because it is quite UGLY (and also blue). If you want to change this, you can download new themes from the Theme Selector in the themes panel.
+The default theme is named Simple. In older versions it was Ugly Blue (the debugging theme) and that is because it is quite UGLY (and also blue). If you want to change this, you can download new themes from the Theme Picker in the themes panel.
 
 [Browse themes](https://robinboers.github.io/SkyLight-themelibrary/)
 
