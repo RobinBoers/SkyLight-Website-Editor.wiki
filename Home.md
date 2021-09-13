@@ -19,5 +19,5 @@ On this wiki you'll find the documentation for SkyLight website builder.
 
 #### Development
 
-- [How to push an update](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-push-an-update-(Developers-ONLY))
+- [How to push an update](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/How-to-push-an-update))
 - [Why wont the online updates work with custom version strings?](https://github.com/RobinBoers/SkyLight-Website-Editor/wiki/Why-wont-the-online-updates-work-with-custom-version-strings%3F)
