@@ -22,4 +22,4 @@ Create a github release and upload the packaged files (`/edit/*`) named package.
 
 ### Update the online version string
 
-SkyLight uses a textfile hosted at `https://code.geheimesite.nl/package/SkyLight/latest.txt` to check if it is at the latest version. Update this file to the new version string, and all the SkyLight instances will tell the users to update (all user = only me :D )
+SkyLight uses a textfile hosted at `https://code.geheimesite.nl/package/SkyLight/latest.txt` to check if it is at the latest version. Update this file to the new version string, and all the SkyLight instances will tell the users to update (all users = only me :D )
