@@ -1,1 +1,1 @@
-The docs have moved to [/docs](https://github.com/RobinBoers/SkyLight-Website-Editor/blob/master/docs/README.md).
+The docs have moved to [docs.geheimesite.nl](https://docs.geheimesite.nl/SkyLight-Website-Editor).
